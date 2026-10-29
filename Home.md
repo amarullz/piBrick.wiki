@@ -25,21 +25,21 @@ Whether you're building your first piBrick, customizing an existing device, or c
 
 ## 🚀 Getting Started
 
-- [Quick Start Guide](Quick-Start-Guide) — Get your piBrick up and running.
-  - [Check Your Package](Quick-Start-Guide#-1-check-your-package) — Check the included components and identify what you need to provide.
-  - [Safety Before Assembly](Quick-Start-Guide#-2-safety-before-assembly) — Review essential hardware and battery safety precautions.
-  - [Assemble Your piBrick](Quick-Start-Guide#-3-assemble-your-pibrick) — Follow the hardware assembly steps.
-  - [Prepare The Operating System](Quick-Start-Guide#-4-prepare-the-operating-system) — Prepare your operating system and boot your device.
-  - [Install the piBrick Linux Drivers](Quick-Start-Guide#-5-install-the-pibrick-linux-drivers) — Install the drivers required for supported hardware features.
-  - [Check Your Device](Quick-Start-Guide#-6-check-your-device) — Verify that the main hardware functions work correctly.
-  - [Keyboard & Trackpad Quick Tips](Quick-Start-Guide#-7-keyboard--trackpad-quick-tips) — Learn keyboard shortcuts and trackpad modes.
-  - [Useful Links & Resources](Quick-Start-Guide#-8-useful-links--resources) — Find the source repositories, firmware, and community links.
-  - [Need Help?](Quick-Start-Guide#-need-help) — Find troubleshooting and community support.
-- [Required Components to Source Yourself](Required-Components-to-Source-Yourself) — Find the required components, battery specifications, CM5 selection guide, and storage installation instructions.
-  - [Battery Requirements](Required-Components-to-Source-Yourself#-battery-requirements) — Check the recommended battery capacity, dimensions, connector, and safety requirements.
-  - [Choose Your Raspberry Pi CM5](Required-Components-to-Source-Yourself#-choose-your-raspberry-pi-cm5) — Understand the differences between CM5 Lite and eMMC variants.
-  - [NVMe SSD Guide](Required-Components-to-Source-Yourself#-nvme-ssd-guide) — Learn about compatible storage and installation considerations.
-  - [Using CM5 with eMMC](Required-Components-to-Source-Yourself#-using-cm5-with-emmc) — Review considerations for preparing and using eMMC storage.
+- [🚀 Quick Start Guide](Quick-Start-Guide) — Get your piBrick up and running.
+  - [📦 Check Your Package](Quick-Start-Guide#-1-check-your-package) — Check the included components and identify what you need to provide.
+  - [⚠️ Safety Before Assembly](Quick-Start-Guide#-2-safety-before-assembly) — Review essential hardware and battery safety precautions.
+  - [🔧 Assemble Your piBrick](Quick-Start-Guide#-3-assemble-your-pibrick) — Follow the hardware assembly steps.
+  - [💾 Prepare The Operating System](Quick-Start-Guide#-4-prepare-the-operating-system) — Prepare your operating system and boot your device.
+  - [⚙️ Install the piBrick Linux Drivers](Quick-Start-Guide#-5-install-the-pibrick-linux-drivers) — Install the drivers required for supported hardware features.
+  - [✅ Check Your Device](Quick-Start-Guide#-6-check-your-device) — Verify that the main hardware functions work correctly.
+  - [⌨️ Keyboard & Trackpad Quick Tips](Quick-Start-Guide#-7-keyboard--trackpad-quick-tips) — Learn keyboard shortcuts and trackpad modes.
+  - [🔗 Useful Links & Resources](Quick-Start-Guide#-8-useful-links--resources) — Find the source repositories, firmware, and community links.
+  - [🆘 Need Help?](Quick-Start-Guide#-need-help) — Find troubleshooting and community support.
+- [🧩 Required Components to Source Yourself](Required-Components-to-Source-Yourself) — Find the required components, battery specifications, CM5 selection guide, and storage installation instructions.
+  - [🔋 Battery Specifications](Required-Components-to-Source-Yourself#-battery-specifications) — Check the recommended battery capacity, dimensions, connector, and safety requirements.
+  - [🧠 Choosing Your Raspberry Pi CM5](Required-Components-to-Source-Yourself#-choosing-your-raspberry-pi-cm5) — Understand the differences between CM5 Lite and eMMC variants.
+  - [💾 NVMe SSD Guide](Required-Components-to-Source-Yourself#-nvme-ssd-guide) — Learn about compatible storage and installation considerations.
+  - [💽 Installing an Operating System on CM5 eMMC](Required-Components-to-Source-Yourself#-installing-an-operating-system-on-cm5-emmc) — Review considerations for preparing and using eMMC storage.
 
 ## 🔌 Additional Parts & Accessories
 
