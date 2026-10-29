@@ -36,17 +36,17 @@ Whether you're building your first piBrick, customizing an existing device, or c
   - [🔗 Useful Links & Resources](Quick-Start-Guide#-8-useful-links--resources) — Find the source repositories, firmware, and community links.
   - [🆘 Need Help?](Quick-Start-Guide#-need-help) — Find troubleshooting and community support.
 
-## 🧩 Required Components to Source Yourself
+## 🧩 Components to Source Yourself
 - [🧩 Required Components to Source Yourself](Required-Components-to-Source-Yourself) — Find the required components, battery specifications, CM5 selection guide, and storage installation instructions.
   - [🔋 Battery Specifications](Required-Components-to-Source-Yourself#-battery-specifications) — Check the recommended battery capacity, dimensions, connector, and safety requirements.
   - [🧠 Choosing Your Raspberry Pi CM5](Required-Components-to-Source-Yourself#-choosing-your-raspberry-pi-cm5) — Understand the differences between CM5 Lite and eMMC variants.
   - [💾 NVMe SSD Guide](Required-Components-to-Source-Yourself#-nvme-ssd-guide) — Learn about compatible storage and installation considerations.
-
-## 🔌 Additional Parts & Accessories
-- [Heatsinks & Cooling](Heatsinks-and-Cooling) — Compatible heatsinks and cooling solutions.
-- [Cables & Extensions](Cables-and-Extensions) — Extension cables, adapters, and connection options.
-- [Camera & Optional Peripherals](Camera-and-Peripherals) — Camera modules and additional peripherals.
-- [Other Parts & Accessories](Other-Parts-and-Accessories) — Replacement parts and optional components.
+- 🔌 Additional Parts & Accessories
+  - [Heatsinks & Cooling](Heatsinks-and-Cooling) — Compatible heatsinks and cooling solutions.
+  - [Cables & Extensions](Cables-and-Extensions) — Extension cables, adapters, and connection options.
+  - [Camera & Optional Peripherals](Camera-and-Peripherals) — Camera modules and additional peripherals.
+  - [Other Parts & Accessories](Other-Parts-and-Accessories) — Replacement parts and optional components.
+- 🛒 Where to Buy Additional Parts - Marketplace Links
 
 ## 🏗️ Flashing and Operating System Guides
 - [💽 Installing an Operating System on CM5 eMMC](Installing-CM5-eMMC-OS) — Guide for preparing and using CM5 with eMMC storage.
