@@ -23,8 +23,8 @@ Whether you're building your first piBrick, customizing an existing device, or c
 ### 🚀 Getting Started
 
 - [Quick Start Guide](Quick-Start-Guide) — Get your piBrick up and running.
-- [Assembly Guide](Detailed-Assembly-Guide) — Learn how to assemble your device.
-- [Software Setup](Software-Setup) — Install and configure the operating system, drivers, and essential software.
+- [Assembly Guide](Quick-Start-Guide#-3-assemble-your-pibrick) — Learn how to assemble your device.
+- [Prepare The Operating System](Quick-Start-Guide#-4-prepare-the-operating-system) — Install and configure the operating system, drivers, and essential software.
 
 ### 🔌 Additional Parts & Accessories
 
