@@ -85,7 +85,7 @@ These settings configure the Linux serial console. They are not required merely 
 
 ## 🌐 3. Connect from a Web Browser
 
-You can access the piBrick serial console directly from a compatible web browser using **[piBrick Serial Shell](piBrick-Serial-Shell)**. No separate terminal application is required.
+You can access the piBrick serial console directly from a compatible web browser using **[piBrick Serial Shell](https://github.com/amarullz/piBrick-Serial-Shell)**. No separate terminal application is required.
 
 **Open the web application:** https://preorder.amarullz.com/serial.html
 
@@ -114,7 +114,7 @@ To capture early boot messages, connect to the serial device before powering on 
 - Web Serial and WebUSB availability depends on the browser, operating system, and device.
 - The WebUSB option supports compatible CH340 adapters with VID `0x1A86` and PID `0x7523`.
 - If the browser does not detect the device, check the cable, bottom USB-C port, side switch, and browser permissions.
-- See the **[piBrick Serial Shell Wiki](piBrick-Serial-Shell)** for virtual keyboard controls, macros, mobile usage, and additional troubleshooting.
+- See the **[piBrick Serial Shell](https://github.com/amarullz/piBrick-Serial-Shell)** for virtual keyboard controls, macros, mobile usage, and additional troubleshooting.
 
 ## 🐧 4. Connect from Linux
 
