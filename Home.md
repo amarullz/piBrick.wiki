@@ -36,6 +36,10 @@ Whether you're building your first piBrick, customizing an existing device, or c
   - [🔗 Useful Links & Resources](Quick-Start-Guide#-8-useful-links--resources) — Find the source repositories, firmware, and community links.
   - [🆘 Need Help?](Quick-Start-Guide#-need-help) — Find troubleshooting and community support.
 
+- [📦 Package Contents](Package-Contents) — Check the included parts, accessories, tools, and screw sets, including their dimensions and intended uses.
+  - [📦 Included Parts](Package-Contents#-included-parts) — Review the main unit, cooling system, wireless antenna, and assembly accessories.
+  - [🔩 Screw Sets](Package-Contents#-screw-sets) — Identify screw sizes and their intended uses for enclosure, battery holder, NVMe SSD, and fan enclosure assembly.
+
 ## 🧩 Components to Source Yourself
 - [🧩 Required Components to Source Yourself](Required-Components-to-Source-Yourself) — Find the required components, battery specifications, CM5 selection guide, and storage installation instructions.
   - [🔋 Battery Specifications](Required-Components-to-Source-Yourself#-battery-specifications) — Check the recommended battery capacity, dimensions, connector, and safety requirements.
