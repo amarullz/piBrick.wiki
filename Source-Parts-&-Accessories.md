@@ -19,27 +19,27 @@ The battery must be compatible with piBrick's power requirements and have integr
 
 For full battery specifications, connector details, and selection guidance, see [Battery Requirements](Required-Components-to-Source-Yourself#-battery-specifications).
 
-- [Amazon — Battery listing](https://a.co/d/0fOyjagz)
-- [Amazon US — Battery listing](https://www.amazon.com/dp/B0GSXZGYMS)
-- [AliExpress — Battery listing](https://a.aliexpress.com/_c2vKXmW7) — May be too thick; verify dimensions before ordering.
-- [Amazon UK — Meshnology 5000 mAh 105080 Battery](https://www.amazon.co.uk/Meshnology-5000mAh-105080-Protection-Insulated/dp/B0F1FFF2VD)
-- [Amazon US — Battery listing](https://www.amazon.com/dp/B0F1FGPQG5)
+- 🔗 [Amazon — Battery listing](https://a.co/d/0fOyjagz)
+- 🔗 [Amazon US — Battery listing](https://www.amazon.com/dp/B0GSXZGYMS)
+- 🔗 [AliExpress — Battery listing](https://a.aliexpress.com/_c2vKXmW7) — May be too thick; verify dimensions before ordering.
+- 🔗 [Amazon UK — Meshnology 5000 mAh 105080 Battery](https://www.amazon.co.uk/Meshnology-5000mAh-105080-Protection-Insulated/dp/B0F1FFF2VD)
+- 🔗 [Amazon US — Battery listing](https://www.amazon.com/dp/B0F1FGPQG5)
 
 ## ⌨️ BBQ20 Keyboard
 
 The BBQ20 keyboard is used for piBrick's physical keyboard and trackpad interface. Verify the exact keyboard model and connector compatibility before purchasing.
 
-- [AliExpress — Keyboard listing](https://a.aliexpress.com/_c3sroUIB)
-- [eBay US — Keyboard listing](https://www.ebay.com/itm/227125035902)
-- [eBay UK — Keyboard listing](https://www.ebay.co.uk/itm/205984073245)
-- [eBay US — Keyboard listing](https://www.ebay.com/itm/226976543988)
+- 🔗 [AliExpress — Keyboard listing](https://a.aliexpress.com/_c3sroUIB)
+- 🔗 [eBay US — Keyboard listing](https://www.ebay.com/itm/227125035902)
+- 🔗 [eBay UK — Keyboard listing](https://www.ebay.co.uk/itm/205984073245)
+- 🔗 [eBay US — Keyboard listing](https://www.ebay.com/itm/226976543988)
 
 ## ❄️ Heatsink
 Check the heatsink dimensions and mounting compatibility before ordering.
 
-- [Seengreat 3007 Cooling Fan for CM5](https://seengreat.com/product/311) - Recommended
-- [CM5 Heatsink with Fan Thermal Pads for Raspberry Pi CM5](https://www.aliexpress.com/item/1005010411377600.html)
-- [AliExpress — Heatsink listing](https://a.aliexpress.com/_c3D8apWj)
+- 🔗 [Seengreat 3007 Cooling Fan for CM5](https://seengreat.com/product/311) - Recommended
+- 🔗 [CM5 Heatsink with Fan Thermal Pads for Raspberry Pi CM5](https://www.aliexpress.com/item/1005010411377600.html)
+- 🔗 [AliExpress — Heatsink listing](https://a.aliexpress.com/_c3D8apWj)
 
 ## 📷 Camera
 
@@ -47,8 +47,8 @@ Check the heatsink dimensions and mounting compatibility before ordering.
 
 Check the camera connector, cable orientation, and physical dimensions before purchasing.
 
-- [AliExpress — Camera listing](https://a.aliexpress.com/_c2xZ7vbd)
-- [Amazon US — Raspberry Pi Camera, 1080p30 listing](https://www.amazon.com/Raspberry-Camera-Support-1080p30-640x480/dp/B0769KS7C7/)
+- 🔗 [AliExpress — Camera listing](https://a.aliexpress.com/_c2xZ7vbd)
+- 🔗 [Amazon US — Raspberry Pi Camera, 1080p30 listing](https://www.amazon.com/Raspberry-Camera-Support-1080p30-640x480/dp/B0769KS7C7/)
 
 ## 🔊 Speakers
 
@@ -56,9 +56,9 @@ Check the camera connector, cable orientation, and physical dimensions before pu
 
 Several possible models are listed below. Verify the physical dimensions, impedance, connector, and fit before purchasing.
 
-- **BV5000:** [AliExpress — Speaker listing](https://a.aliexpress.com/_c43fglOH)
-- **Model 4:** [AliExpress — Speaker listing](https://a.aliexpress.com/_c30vadoX)
-- **Model 1511:** [AliExpress — Speaker listing](https://a.aliexpress.com/_c4kddH1p)
+- **BV5000:** 🔗 [AliExpress — Speaker listing](https://a.aliexpress.com/_c43fglOH)
+- **Model 4:** 🔗 [AliExpress — Speaker listing](https://a.aliexpress.com/_c30vadoX)
+- **Model 1511:** 🔗 [AliExpress — Speaker listing](https://a.aliexpress.com/_c4kddH1p)
 
 ## 🔌 JST 4-Pin Cables
 
@@ -66,8 +66,8 @@ Several possible models are listed below. Verify the physical dimensions, impeda
 
 Verify the connector series, pitch, pin count, cable length, and wire order before purchasing. Similar-looking connectors may not have the same pinout.
 
-- [AliExpress — 4-pin cable listing](https://www.aliexpress.com/item/1005004473427932.html)
-- [Amazon US — Daier 4-pin micro connector cable](https://www.amazon.com/daier-Micro-4-Pin-Connector-Female/dp/B01DUC1M2O/)
+- 🔗 [AliExpress — 4-pin cable listing](https://www.aliexpress.com/item/1005004473427932.html)
+- 🔗 [Amazon US — Daier 4-pin micro connector cable](https://www.amazon.com/daier-Micro-4-Pin-Connector-Female/dp/B01DUC1M2O/)
 
 ## 💡 Before You Order
 
