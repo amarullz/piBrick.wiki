@@ -41,17 +41,15 @@ Whether you're building your first piBrick, customizing an existing device, or c
   - [🔋 Battery Specifications](Required-Components-to-Source-Yourself#-battery-specifications) — Check the recommended battery capacity, dimensions, connector, and safety requirements.
   - [🧠 Choosing Your Raspberry Pi CM5](Required-Components-to-Source-Yourself#-choosing-your-raspberry-pi-cm5) — Understand the differences between CM5 Lite and eMMC variants.
   - [💾 NVMe SSD Guide](Required-Components-to-Source-Yourself#-nvme-ssd-guide) — Learn about compatible storage and installation considerations.
-  - [💽 Installing an Operating System on CM5 eMMC](Required-Components-to-Source-Yourself#-installing-an-operating-system-on-cm5-emmc) — Review considerations for preparing and using eMMC storage.
 
 ## 🔌 Additional Parts & Accessories
-
-- [Battery Specifications](Battery-Specifications) — Battery dimensions, connector, polarity, and compatibility.
-- [Choosing Your Raspberry Pi CM5](Choosing-Your-CM5) — Compare CM5 variants and choose the right module.
-- [CM5 with eMMC Storage](CM5-eMMC-Installation) — Prepare and configure a CM5 with built-in eMMC storage.
 - [Heatsinks & Cooling](Heatsinks-and-Cooling) — Compatible heatsinks and cooling solutions.
 - [Cables & Extensions](Cables-and-Extensions) — Extension cables, adapters, and connection options.
 - [Camera & Optional Peripherals](Camera-and-Peripherals) — Camera modules and additional peripherals.
 - [Other Parts & Accessories](Other-Parts-and-Accessories) — Replacement parts and optional components.
+
+## 🏗️ Flashing and Operating System Guides
+- [💽 Installing an Operating System on CM5 eMMC](Installing an Operating System on CM5 eMMC) — Guide for preparing and using CM5 with eMMC storage.
 
 ## 🛠️ Guides & Troubleshooting
 
