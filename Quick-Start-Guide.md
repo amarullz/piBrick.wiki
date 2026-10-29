@@ -1,14 +1,165 @@
-New to piBrick? Start here to learn about the hardware, prepare the required components, and get your device up and running.
+# 🚀 piBrick PocketCM5 — Quick Start Guide
 
-- 📖 **[Quick Start Guide](Quick-Start-Guide)** — Get started with the essential steps to prepare, assemble, and boot your piBrick.
-- 🔧 **[Assembly Guide](Detailed-Assembly-Guide)** — Follow the detailed hardware assembly instructions, including component installation and important precautions.
-- 💻 **[Software Setup](Software-Setup)** — Learn how to install and configure the operating system, drivers, and essential software.
+Welcome to piBrick PocketCM5!
 
-## 🛠️ Guides & Troubleshooting
+This guide walks you through the essential steps to prepare your hardware, assemble your device, boot Linux, and install the piBrick drivers.
 
-Explore configuration tips, customization options, and solutions to common hardware and software problems.
+If this is your first time using piBrick, follow the steps in order and check the safety notes before assembling or powering on your device.
 
-- ⚙️ **[Tweaks & Tips](Tweaks-and-Tips)** — Discover useful configurations, customizations, and ways to get more out of your piBrick.
-- 🩺 **[Troubleshooting](Troubleshooting)** — Find solutions to common issues and learn how to diagnose hardware and software problems.
-- ❓ **[FAQ](FAQ)** — Find answers to frequently asked questions about piBrick hardware, assembly, software, and compatibility.
-- 🛡️ **[Safety & Maintenance](Safety-and-Maintenance)** — Learn about battery safety, proper handling, maintenance, and hardware care.
+> **Important:** The Raspberry Pi Compute Module 5 (CM5), LiPo battery, and M.2 NVMe SSD are not included with the piBrick PocketCM5 kit. Check your package contents and prepare the required components before starting.
+
+## 📦 1. Check Your Package
+
+Before assembly, check that your package contains the expected parts:
+
+- piBrick PocketCM5 Main Unit
+- CM5 Heatsink + Fan, (thermal pads, screws, and spacers)
+- Dual-band Wi-Fi antenna
+- Supplied screw sets
+- Hex tool and included 3D-printed parts
+- JST connector cables and other supplied accessories
+- Quick user manual
+
+Package contents may vary by product version. Refer to your package documentation for the exact contents.
+
+### Components You Must Provide
+
+- **Raspberry Pi Compute Module 5 (CM5)** — choose a compatible model.
+- **1S LiPo battery** — a compatible single-cell battery with integrated PCM/BMS protection.
+- **M.2 NVMe SSD** — optional if you plan to use another supported storage or boot configuration.
+
+See [Additional Parts & Accessories](Additional-Parts-and-Accessories) for component specifications and compatibility information.
+
+## ⚠️ 2. Safety Before Assembly
+
+Read these precautions before handling the hardware.
+
+- Disconnect all power before installing or removing the CM5.
+- Use appropriate electrostatic discharge (ESD) precautions.
+- Handle FPC cables and connectors carefully. Fully seat connectors without forcing or sharply bending the cables.
+- Use only a suitable, high-quality 1S LiPo battery with integrated PCM/BMS protection.
+- Never use a damaged or swollen battery, reverse its polarity, or short its terminals.
+- Stop using the device immediately if the battery becomes excessively hot or you notice smoke or an unusual odor.
+- Do not overtighten screws or force them into mounting points.
+
+> **Battery warning:** Verify battery voltage, connector orientation, and polarity against the board documentation before connecting it. Wire colors alone are not sufficient to establish polarity.
+
+## 🔧 3. Assemble Your piBrick
+
+Follow these steps to install the main components.
+
+1. **Open the enclosure.** Follow the [Case Opening Guide](https://www.youtube.com/watch?v=LbCXG7IgLO4) before disassembling your device.
+2. **Install the CM5.** With power disconnected, carefully fit the Raspberry Pi Compute Module 5 onto the piBrick MainBoard.
+3. **Prepare the heatsink.** Use the supplied hex tool to install the hex spacer from the heatsink.
+4. **Install the thermal pads and heatsink.** Position the thermal pads correctly and secure the heatsink using the screws supplied with it.
+5. **Remove the battery holder.** Unscrew and set it aside.
+6. **Position the battery.** Place a compatible battery in the battery compartment and reinstall the holder.
+7. **Connect the battery.** Connect the battery cable to the connector at the bottom-left of the piBrick MainBoard, after verifying the connector orientation and polarity.
+8. **Close the enclosure.** Ensure that cables are properly routed and not trapped or pinched before closing the case.
+
+For detailed disassembly instructions, watch the [Case Opening Guide](https://www.youtube.com/watch?v=LbCXG7IgLO4).
+
+## 💾 4. Prepare the Operating System
+
+### Booting from microSD
+
+The supplied quick-start procedure uses a microSD card for the initial operating system setup.
+
+1. Choose a Linux operating system image compatible with your Raspberry Pi CM5 configuration.
+2. Flash the image to a microSD card using an appropriate imaging tool.
+3. Insert the microSD card into your piBrick.
+4. Power on the device.
+5. Complete the operating system's initial setup.
+
+**Note:** CM5 modules with built-in eMMC storage may require a different preparation or boot configuration. See [CM5 with eMMC Storage](CM5-eMMC-Installation) for additional instructions.
+
+## ⚙️ 5. Install the piBrick Linux Drivers
+
+After booting Linux, install the piBrick drivers to enable the supported hardware features.
+
+You can open a terminal directly on the device or connect remotely over SSH.
+
+Run the following commands:
+
+```bash
+cd ~
+git clone https://github.com/amarullz/pibrick-drivers.git
+cd pibrick-drivers
+bash install.sh
+```
+
+Follow the installer's prompts and restart your piBrick if requested.
+
+### Alternative Ways to Access the Terminal
+
+If you cannot use the built-in display or keyboard yet, you can access the device through one of these methods, where supported:
+
+- SSH
+- An external display and keyboard connected through HDMI and USB
+- Serial console
+- Raspberry Pi Connect
+
+For driver source code and updates, visit the [piBrick Drivers repository](https://github.com/amarullz/pibrick-drivers).
+
+## ✅ 6. Check Your Device
+
+After installation and any requested restart, verify the basic functions of your piBrick.
+
+- [ ] The system boots successfully.
+- [ ] The display shows an image correctly.
+- [ ] Touch input works as expected.
+- [ ] The physical keyboard and trackpad respond.
+- [ ] The battery and charging functions behave normally.
+- [ ] Wi-Fi and other required connectivity features work.
+- [ ] Audio and other installed peripherals work as expected.
+
+Some functions may depend on your operating system, driver version, and installed hardware.
+
+If something does not work, consult the [Troubleshooting](Troubleshooting) guide.
+
+## ⌨️ 7. Keyboard & Trackpad Quick Tips
+
+The PocketCM5 keyboard includes several useful shortcuts.
+
+### Symbols and Numbers
+
+- Press **SYM** to access the symbol layer.
+- Tap **SYM** for one-shot input.
+- Hold **SYM** to keep the symbol layer active.
+- Double-tap **SYM** to access Layer 2.
+- Press **SYM**, then **Right Shift**, to access Layer 3.
+
+### Trackpad and Arrow Modes
+
+- Tap and hold **BACK** to switch between modes.
+- A blinking indicator means arrow mode.
+- A steady indicator means mouse mode.
+
+### Customize the Keyboard
+
+Use [Vial](https://vial.rocks/) to customize key mappings.
+
+Keyboard firmware and the recovery keymap are available in the [piBrick PocketCM5 Keyboard Firmware repository](https://github.com/amarullz/pibrick_pocketcm5_keyboard).
+
+## 🔗 8. Useful Links & Resources
+
+- 🐙 [piBrick GitHub Repository](https://github.com/amarullz/piBrick) — Main project repository.
+- ⚓ [piBrick Linux Drivers](https://github.com/amarullz/pibrick-drivers) — Display, touchscreen, power, and related drivers.
+- ⌨️ [Keyboard Firmware](https://github.com/amarullz/pibrick_pocketcm5_keyboard) — Keyboard firmware and recovery resources.
+- 🔬 [OSHWLab PCB & Schematics](https://oshwlab.com/amarullz/pibrick-pocketcm5) — Mainboard PCB design and schematics.
+- 🛟 [piBrick Discord](https://discord.gg/e9qUdJ4aVr) — Community help and project updates.
+- 🛍️ [piBrick Tindie Store](https://www.tindie.com/stores/amarullz/) — Available products and kits.
+- 📺 [YouTube](https://www.youtube.com/@amarullz) — Demonstrations and project videos.
+
+## 🆘 Need Help?
+
+If you encounter problems during assembly or setup:
+
+1. Recheck the relevant assembly and installation steps.
+2. Verify that your components are compatible with your hardware revision.
+3. Review the [Troubleshooting](Troubleshooting) page.
+4. Ask for help in the [piBrick Discord community](https://discord.gg/e9qUdJ4aVr).
+
+---
+
+*This guide is based on the piBrick PocketCM5 Quick Start Guide and Package Guide & Safety documentation. Instructions and supported configurations may change as the hardware and software evolve.*
