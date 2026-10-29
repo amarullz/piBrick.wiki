@@ -87,7 +87,7 @@ These settings configure the Linux serial console. They are not required merely 
 
 You can access the piBrick serial console directly from a compatible web browser using **[piBrick Serial Shell](https://github.com/amarullz/piBrick-Serial-Shell)**. No separate terminal application is required.
 
-**Open the web application:** https://preorder.amarullz.com/serial.html
+**Open the web application:** https://serial.amarullz.com/
 
 ### Requirements
 
@@ -101,7 +101,7 @@ You can access the piBrick serial console directly from a compatible web browser
 
 1. Connect piBrick's bottom USB-C port to your computer using a USB data cable.
 2. Set the side switch to the UP position.
-3. Open [piBrick Serial Shell](https://preorder.amarullz.com/serial.html).
+3. Open [piBrick Serial Shell](https://serial.amarullz.com/).
 4. Choose **Serial** to use the browser's Web Serial API, or **USB** for a supported CH340 interface.
 5. Select the detected device and grant permission when the browser prompts you.
 6. Configure the baud rate to `115200` and use the serial settings required by the target device.
