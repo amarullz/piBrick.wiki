@@ -45,12 +45,13 @@ Whether you're building your first piBrick, customizing an existing device, or c
   - [🔋 Battery Specifications](Required-Components-to-Source-Yourself#-battery-specifications) — Check the recommended battery capacity, dimensions, connector, and safety requirements.
   - [🧠 Choosing Your Raspberry Pi CM5](Required-Components-to-Source-Yourself#-choosing-your-raspberry-pi-cm5) — Understand the differences between CM5 Lite and eMMC variants.
   - [💾 NVMe SSD Guide](Required-Components-to-Source-Yourself#-nvme-ssd-guide) — Learn about compatible storage and installation considerations.
-- 🔌 Additional Parts & Accessories
-  - [Heatsinks & Cooling](Heatsinks-and-Cooling) — Compatible heatsinks and cooling solutions.
-  - [Cables & Extensions](Cables-and-Extensions) — Extension cables, adapters, and connection options.
-  - [Camera & Optional Peripherals](Camera-and-Peripherals) — Camera modules and additional peripherals.
-  - [Other Parts & Accessories](Other-Parts-and-Accessories) — Replacement parts and optional components.
-- 🛒 Where to Buy Additional Parts - Marketplace Links
+- [🛍️ Where to Source Parts & Accessories](Source-Parts-&-Accessories) — Find marketplace links and reference specifications for components you may need to purchase separately.
+  - [🔋 Battery](Source-Parts-&-Accessories#-battery) — Find battery listings and review the required specifications.
+  - [⌨️ BBQ20 Keyboard](Source-Parts-&-Accessories#-bbq20-keyboard) — Browse marketplace listings for the physical keyboard.
+  - [❄️ Heatsink](Source-Parts-&-Accessories#-heatsink) — Find a heatsink listing.
+  - [📷 Camera](Source-Parts-&-Accessories#-camera) — Browse camera options and compatibility notes.
+  - [🔊 Speakers](Source-Parts-&-Accessories#-speakers) — Find speaker options and reference specifications.
+  - [🔌 JST 4-Pin Cables](Source-Parts-&-Accessories#-jst-4-pin-cables) — Find cables for internal USB, I²C, and speaker connections.
 
 ## 🏗️ Flashing and Operating System Guides
 - [💽 Installing an Operating System on CM5 eMMC](Installing-CM5-eMMC-OS) — Guide for preparing and using CM5 with eMMC storage.
