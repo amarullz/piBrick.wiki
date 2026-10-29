@@ -49,7 +49,7 @@ Whether you're building your first piBrick, customizing an existing device, or c
 - [Other Parts & Accessories](Other-Parts-and-Accessories) — Replacement parts and optional components.
 
 ## 🏗️ Flashing and Operating System Guides
-- [💽 Installing an Operating System on CM5 eMMC](Installing an Operating System on CM5 eMMC) — Guide for preparing and using CM5 with eMMC storage.
+- [💽 Installing an Operating System on CM5 eMMC](Installing-CM5-eMMC-OS) — Guide for preparing and using CM5 with eMMC storage.
 
 ## 🛠️ Guides & Troubleshooting
 
