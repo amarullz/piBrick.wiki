@@ -17,7 +17,7 @@ These links are provided as a sourcing reference to help you find potentially co
 
 The battery must be compatible with piBrick's power requirements and have integrated battery protection. Check the connector polarity and physical thickness before ordering.
 
-For full battery specifications, connector details, and selection guidance, see [Battery Requirements](Required-Components-to-Source-Yourself#-battery-requirements).
+For full battery specifications, connector details, and selection guidance, see [Battery Requirements](Required-Components-to-Source-Yourself#-battery-specifications).
 
 - [Amazon — Battery listing](https://a.co/d/0fOyjagz)
 - [Amazon US — Battery listing](https://www.amazon.com/dp/B0GSXZGYMS)
