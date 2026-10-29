@@ -10,23 +10,34 @@ Whether you're building your first piBrick, customizing an existing device, or c
 
 ---
 
-## 📑 Table of Contents
+# 📑 Table of Contents
 
-### 🧱 piBrick Projects
+## 🧱 piBrick Projects
 
 - [piBrick Projects & Models](piBrick-Projects-&-Models) — Explore available and upcoming piBrick models, their specifications, and hardware differences.
 
-### 🛒 Purchasing piBrick
+## 🛒 Purchasing piBrick
 
 - [Where to Buy piBrick](Where-to-Buy-piBrick) — Compare Tindie purchases and the piBrick preorder system.
+  - [Tindie — Ready-to-Ship Stock](Where-to-Buy-piBrick#-tindie--ready-to-ship-stock) — Buy available units for faster shipping.
+  - [piBrick Preorder — More Flexibility](Where-to-Buy-piBrick#-pibrick-preorder--more-flexibility) — Explore preorder options, customization, and order monitoring.
+  - [Which Option Should I Choose?](Where-to-Buy-piBrick#-which-option-should-i-choose) — Compare the two purchasing methods.
 
-### 🚀 Getting Started
+## 🚀 Getting Started
 
 - [Quick Start Guide](Quick-Start-Guide) — Get your piBrick up and running.
-- [Assembly Guide](Quick-Start-Guide#-3-assemble-your-pibrick) — Learn how to assemble your device.
-- [Prepare The Operating System](Quick-Start-Guide#-4-prepare-the-operating-system) — Install and configure the operating system, drivers, and essential software.
+  - [Check Your Package](Quick-Start-Guide#-1-check-your-package) — Check the included components and identify what you need to provide.
+  - [Safety Before Assembly](Quick-Start-Guide#-2-safety-before-assembly) — Review essential hardware and battery safety precautions.
+  - [Assemble Your piBrick](Quick-Start-Guide#-3-assemble-your-pibrick) — Follow the hardware assembly steps.
+  - [Prepare The Operating System](Quick-Start-Guide#-4-prepare-the-operating-system) — Prepare your operating system and boot your device.
+  - [Install the piBrick Linux Drivers](Quick-Start-Guide#-5-install-the-pibrick-linux-drivers) — Install the drivers required for supported hardware features.
+  - [Check Your Device](Quick-Start-Guide#-6-check-your-device) — Verify that the main hardware functions work correctly.
+  - [Keyboard & Trackpad Quick Tips](Quick-Start-Guide#-7-keyboard--trackpad-quick-tips) — Learn keyboard shortcuts and trackpad modes.
+  - [Useful Links & Resources](Quick-Start-Guide#-8-useful-links--resources) — Find the source repositories, firmware, and community links.
+  - [Need Help?](Quick-Start-Guide#-need-help) — Find troubleshooting and community support.
 
-### 🔌 Additional Parts & Accessories
+
+## 🔌 Additional Parts & Accessories
 
 - [Battery Specifications](Battery-Specifications) — Battery dimensions, connector, polarity, and compatibility.
 - [Choosing Your Raspberry Pi CM5](Choosing-Your-CM5) — Compare CM5 variants and choose the right module.
@@ -36,20 +47,20 @@ Whether you're building your first piBrick, customizing an existing device, or c
 - [Camera & Optional Peripherals](Camera-and-Peripherals) — Camera modules and additional peripherals.
 - [Other Parts & Accessories](Other-Parts-and-Accessories) — Replacement parts and optional components.
 
-### 🛠️ Guides & Troubleshooting
+## 🛠️ Guides & Troubleshooting
 
 - [Tweaks & Tips](Tweaks-and-Tips) — Customizations, useful configurations, and performance tips.
 - [Troubleshooting](Troubleshooting) — Diagnose and solve common hardware and software problems.
 - [FAQ](FAQ) — Frequently asked questions.
 - [Safety & Maintenance](Safety-and-Maintenance) — Safe handling, maintenance, and repair guidance.
 
-### 📚 Technical Documentation
+## 📚 Technical Documentation
 
 - [Hardware Reference](Hardware-Reference) — Hardware specifications, PCB information, schematics, and connector pinouts.
 - [Software & Development](Software-and-Development) — Linux drivers, device tree overlays, firmware, and development instructions.
 - [3D Models & Enclosures](3D-Models-and-Enclosures) — Enclosure designs and 3D-printing resources.
 
-### 🌐 Project Resources & Community
+## 🌐 Project Resources & Community
 
 - [Project Links & Resources](Project-Resources) — Official repositories, hardware designs, firmware, and external resources.
 - [Contributing to piBrick](Contributing) — Contribute documentation, report issues, and share improvements.
