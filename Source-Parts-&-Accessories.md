@@ -35,9 +35,10 @@ The BBQ20 keyboard is used for piBrick's physical keyboard and trackpad interfac
 - [eBay US — Keyboard listing](https://www.ebay.com/itm/226976543988)
 
 ## ❄️ Heatsink
-
 Check the heatsink dimensions and mounting compatibility before ordering.
 
+- [Seengreat 3007 Cooling Fan for CM5](https://seengreat.com/product/311) - Recommended
+- [CM5 Heatsink with Fan Thermal Pads for Raspberry Pi CM5](https://www.aliexpress.com/item/1005010411377600.html)
 - [AliExpress — Heatsink listing](https://a.aliexpress.com/_c3D8apWj)
 
 ## 📷 Camera
