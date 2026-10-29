@@ -2,6 +2,8 @@
 
 **piBrick is an Open Source Hardware project(s).**
 
+<img width="720" height="200" alt="image" src="https://github.com/user-attachments/assets/b2cf580d-d974-45d2-9ec0-026bbb6515e4" />
+
 The piBrick project explores and develops open-source hardware designs, tools, and solutions for handheld computing and beyond. Built around the idea of making hardware more accessible, customizable, and extensible, piBrick encourages makers, developers, and hardware enthusiasts to explore, build, modify, and improve its designs.
 
 This Wiki serves as the central documentation hub for piBrick projects, covering hardware specifications, assembly instructions, additional parts and accessories, software configuration, troubleshooting, and development resources.
@@ -69,9 +71,22 @@ Whether you're building your first piBrick, customizing an existing device, or c
 - [Software & Development](Software-and-Development) — Linux drivers, device tree overlays, firmware, and development instructions.
 - [3D Models & Enclosures](3D-Models-and-Enclosures) — Enclosure designs and 3D-printing resources.
 
-## 🌐 Project Resources & Community
+# 🌐 Resources & Community
+- 🛟 piBrick Discord: https://discord.gg/e9qUdJ4aVr
+- 🔬 OSHWLab (PCB and Schematic): https://oshwlab.com/amarullz/pibrick-pocketcm5
+- 🤖 Github: https://github.com/amarullz/
+- 🤖 piBrick Github: https://github.com/amarullz/piBrick
+- 📺 Youtube: https://www.youtube.com/@amarullz
+- 📸 Instagram: https://www.instagram.com/amarullz/
+- 💝 Donation: https://paypal.me/amarullz
 
-- [Project Links & Resources](Project-Resources) — Official repositories, hardware designs, firmware, and external resources.
+## 🗂️ Resources Repository
+- **Linux Driver**
+  - ⚓ Display, Touchscreen, Power: https://github.com/amarullz/pibrick-drivers
+- **Firmwares**
+  - ⌨️ Keyboard Firmware: https://github.com/amarullz/pibrick_pocketcm5_keyboard
+
+## 🗃️ Other Resources
 - [Contributing to piBrick](Contributing) — Contribute documentation, report issues, and share improvements.
 - [Glossary](Glossary) — Explanations of technical terms and abbreviations.
 
