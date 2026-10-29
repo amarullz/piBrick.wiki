@@ -308,7 +308,7 @@ If the device does not boot, verify that the OS image is compatible with CM5 and
 
 After Linux boots successfully, install the piBrick drivers to enable the supported hardware features.
 
-Follow the [Quick Start Guide](Quick-Start-Guide#-5-install-the-pibrick-linux-drivers).
+Follow the [Quick Start Guide](Quick-Start-Guide#-4-prepare-the-operating-system).
 
 ## 🛠️ Troubleshooting
 
