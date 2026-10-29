@@ -58,6 +58,8 @@ Whether you're building your first piBrick, customizing an existing device, or c
 
 ## 🏗️ Flashing and Operating System Guides
 - [💽 Installing an Operating System on CM5 eMMC](Installing-CM5-eMMC-OS) — Guide for preparing and using CM5 with eMMC storage.
+- [🖥️ USB Serial Console Guide](USB-Serial-Console-Guide) — Access the Linux terminal, monitor early boot messages, troubleshoot startup issues, and install piBrick drivers without HDMI or SSH.
+
 
 ## 🛠️ Guides & Troubleshooting
 
