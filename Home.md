@@ -83,6 +83,9 @@ Whether you're building your first piBrick, customizing an existing device, or c
 - 📸 Instagram: https://www.instagram.com/amarullz/
 - 💝 Donation: https://paypal.me/amarullz
 
+## Tools
+- 🔌 Online piBrick Serial Shell: https://serial.amarullz.com/ ([Repository](https://github.com/amarullz/piBrick-Serial-Shell))
+
 ## 🗂️ Resources Repository
 - **Linux Driver**
   - ⚓ Display, Touchscreen, Power: https://github.com/amarullz/pibrick-drivers
