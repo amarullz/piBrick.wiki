@@ -71,7 +71,7 @@ The supplied quick-start procedure uses a microSD card for the initial operating
 4. Power on the device.
 5. Complete the operating system's initial setup.
 
-**Note:** CM5 modules with built-in eMMC storage may require a different preparation or boot configuration. See [CM5 with eMMC Storage](CM5-eMMC-Installation) for additional instructions.
+**Note:** CM5 modules with built-in eMMC storage may require a different preparation or boot configuration. See [💽 Installing an Operating System on CM5 eMMC](Required-Components-to-Source-Yourself#-installing-an-operating-system-on-cm5-emmc) for additional instructions.
 
 ## ⚙️ 5. Install the piBrick Linux Drivers
 
