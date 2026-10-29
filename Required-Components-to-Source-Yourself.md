@@ -7,7 +7,7 @@ Storage is also an important consideration. Depending on your CM5 model and pref
 
 This guide explains what you need to prepare, how to choose compatible components, and where to find the relevant installation instructions.
 
-## 📋 Required & Optional Components
+# 📋 Required & Optional Components
 
 | Component | Requirement | Notes |
 |---|---|---|
@@ -21,11 +21,11 @@ This guide explains what you need to prepare, how to choose compatible component
 
 ---
 
-## 🔋 Battery Specifications
+# 🔋 Battery Specifications
 
 The piBrick PocketCM5 requires a compatible single-cell (1S) LiPo battery for portable operation.
 
-### Recommended Battery
+## Recommended Battery
 
 | Specification | Requirement |
 |---|---|
@@ -40,7 +40,7 @@ The piBrick PocketCM5 requires a compatible single-cell (1S) LiPo battery for po
 
 The dimensions and connector must be checked carefully before ordering. Batteries with the same capacity may have different dimensions, connector types, or cable orientations.
 
-### 🔌 Battery Connector & Cable Orientation
+## 🔌 Battery Connector & Cable Orientation
 
 The battery connects to the battery connector on the piBrick MainBoard.
 
@@ -63,7 +63,7 @@ Before connecting the battery:
 ---
 
 
-## 🧠 Choosing Your Raspberry Pi CM5
+# 🧠 Choosing Your Raspberry Pi CM5
 
 The Raspberry Pi Compute Module 5 (CM5) is the main computing module used by piBrick PocketCM5.
 
@@ -71,7 +71,7 @@ The Raspberry Pi Compute Module 5 (CM5) is the main computing module used by piB
 
 CM5 variants differ in RAM capacity, wireless connectivity, and onboard eMMC storage. Check the full part number before purchasing to ensure you select the correct configuration.
 
-### 📡 CM5 Wireless vs. Non-Wireless
+## 📡 CM5 Wireless vs. Non-Wireless
 
 CM5 modules are available with or without onboard wireless connectivity.
 
@@ -140,7 +140,7 @@ CM5 Lite does not mean a lower-performance processor. It simply means the module
 
 **Important:** NVMe boot support and boot-device selection depend on the CM5 boot configuration and the operating system. Make sure your chosen OS supports the intended boot method.
 
-### ✅ Recommended CM5 Selection
+## ✅ Recommended CM5 Selection
 
 When purchasing a CM5 for piBrick PocketCM5:
 
@@ -156,13 +156,13 @@ For the complete list of variants and ordering information, see the [official Ra
 ---
 
 
-## 💾 NVMe SSD Guide
+# 💾 NVMe SSD Guide
 
 The piBrick MainBoard supports M.2 NVMe SSDs in **2230 and 2242 form factors** for additional storage.
 
 An NVMe SSD is useful for installing Linux, storing applications and development tools, and keeping larger files. However, an SSD is optional if you prefer to use another supported storage configuration.
 
-### Before Buying an NVMe SSD
+## Before Buying an NVMe SSD
 
 Check the following before purchasing:
 
@@ -172,7 +172,7 @@ Check the following before purchasing:
 - **Thermal clearance:** Ensure that the SSD and any heatsink fit inside the enclosure.
 - **Boot configuration:** Confirm that your chosen operating system and firmware configuration support your intended boot arrangement.
 
-### 🔧 Installing and Securing the NVMe SSD
+## 🔧 Installing and Securing the NVMe SSD
 
 1. Make sure your piBrick is completely powered off and disconnected from its battery before assembly.
 2. Open the enclosure using the [Case Opening Guide](https://www.youtube.com/watch?v=LbCXG7IgLO4).
@@ -196,7 +196,7 @@ For maximum flexibility when experimenting with different operating systems, we 
 
 ---
 
-## 💽 Installing an Operating System on CM5 eMMC
+# 💽 Installing an Operating System on CM5 eMMC
 
 CM5 modules with onboard eMMC storage can use that storage for the operating system and files.
 
@@ -212,7 +212,7 @@ Prepare the following:
 - A compatible operating system image.
 - The official Raspberry Pi tools and instructions required for your selected flashing method.
 
-### Installation Overview
+## Installation Overview
 
 1. **Identify your CM5 variant.** Confirm that your module includes eMMC storage.
 2. **Back up important data.** Imaging eMMC can erase existing contents.
@@ -231,7 +231,7 @@ For general CM5 information, start with the official [Raspberry Pi Compute Modul
 
 ---
 
-## 🔗 Related Guides
+# 🔗 Related Guides
 
 - 🚀 [Quick Start Guide](Quick-Start-Guide) — Assemble your piBrick, boot Linux, and install the drivers.
 - 🔧 [Assembly Guide](Quick-Start-Guide#-3-assemble-your-pibrick) — Follow the hardware assembly procedure.
