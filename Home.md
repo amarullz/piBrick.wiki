@@ -35,6 +35,8 @@ Whether you're building your first piBrick, customizing an existing device, or c
   - [⌨️ Keyboard & Trackpad Quick Tips](Quick-Start-Guide#-7-keyboard--trackpad-quick-tips) — Learn keyboard shortcuts and trackpad modes.
   - [🔗 Useful Links & Resources](Quick-Start-Guide#-8-useful-links--resources) — Find the source repositories, firmware, and community links.
   - [🆘 Need Help?](Quick-Start-Guide#-need-help) — Find troubleshooting and community support.
+
+## 🧩 Required Components to Source Yourself
 - [🧩 Required Components to Source Yourself](Required-Components-to-Source-Yourself) — Find the required components, battery specifications, CM5 selection guide, and storage installation instructions.
   - [🔋 Battery Specifications](Required-Components-to-Source-Yourself#-battery-specifications) — Check the recommended battery capacity, dimensions, connector, and safety requirements.
   - [🧠 Choosing Your Raspberry Pi CM5](Required-Components-to-Source-Yourself#-choosing-your-raspberry-pi-cm5) — Understand the differences between CM5 Lite and eMMC variants.
