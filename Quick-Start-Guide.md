@@ -96,9 +96,12 @@ If you cannot use the built-in display or keyboard yet, you can access the devic
 
 - SSH
 - An external display and keyboard connected through HDMI and USB
-- Serial console
 - Raspberry Pi Connect
 
+#### 🖥️ Serial console driver installation
+If you don't have access to SSH, an HDMI display, or Raspberry Pi Connect, you can still access your piBrick terminal through its built-in USB-to-serial interface. See the [🖥️ USB Serial Console Guide](USB-Serial-Console-Guide) for setup instructions.
+
+### Driver Source Code
 For driver source code and updates, visit the [piBrick Drivers repository](https://github.com/amarullz/pibrick-drivers).
 
 ## ✅ 6. Check Your Device
