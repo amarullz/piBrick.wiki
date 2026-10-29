@@ -155,35 +155,44 @@ For the complete list of variants and ordering information, see the [official Ra
 
 ---
 
+
 ## 💾 NVMe SSD Guide
 
-The piBrick MainBoard supports an M.2 NVMe SSD for additional storage.
+The piBrick MainBoard supports M.2 NVMe SSDs in **2230 and 2242 form factors** for additional storage.
 
-An NVMe SSD can be useful for a Linux installation, applications, development tools, and larger files. However, an SSD is not required if you plan to use another supported storage configuration.
+An NVMe SSD is useful for installing Linux, storing applications and development tools, and keeping larger files. However, an SSD is optional if you prefer to use another supported storage configuration.
 
 ### Before Buying an NVMe SSD
 
 Check the following before purchasing:
 
 - **Interface:** Choose a compatible M.2 NVMe PCIe SSD, not an M.2 SATA-only drive.
-- **Physical size:** Verify the supported SSD dimensions and mounting position for your MainBoard revision.
+- **Physical size:** The piBrick MainBoard supports **M.2 2230 (30 mm long)** and **M.2 2242 (42 mm long)** SSDs.
 - **Capacity:** Choose a capacity suitable for your operating system and intended workload.
 - **Thermal clearance:** Ensure that the SSD and any heatsink fit inside the enclosure.
 - **Boot configuration:** Confirm that your chosen operating system and firmware configuration support your intended boot arrangement.
 
-<!-- TODO: Add the supported M.2 form factor, maximum SSD length, and verified compatibility notes for each MainBoard revision. -->
+### 🔧 Installing and Securing the NVMe SSD
 
-### Installing an NVMe SSD
-
-1. Shut down the device and disconnect all power, including the battery.
+1. Make sure your piBrick is completely powered off and disconnected from its battery before assembly.
 2. Open the enclosure using the [Case Opening Guide](https://www.youtube.com/watch?v=LbCXG7IgLO4).
 3. Locate the M.2 SSD connector on the piBrick MainBoard.
-4. Insert the compatible SSD carefully and secure it with the correct mounting screw.
-5. Check that the SSD is seated correctly and does not interfere with the enclosure or other components.
-6. Reassemble the device.
-7. Boot Linux and verify that the SSD is detected.
+4. Insert the SSD into the connector at a slight angle.
+5. Gently lower the SSD until its mounting notch aligns with the corresponding mounting point on the MainBoard.
+6. Secure the SSD using the **M2.0 × 3 mm screw supplied in the piBrick package**.
+7. Check that the SSD is seated properly and secured without excessive force before closing the enclosure.
+8. Reassemble the device.
+9. Boot Linux and verify that the SSD is detected.
 
-If you intend to install Linux on the SSD, follow the installation instructions for your chosen operating system and confirm that your CM5 boot configuration supports it.
+**Important:** Use the supplied M2.0 × 3 mm screw for the SSD mounting point. Do not overtighten it, as excessive force can damage the SSD or the MainBoard.
+
+### 💡 Storage and Operating System Tips
+
+- **CM5 Lite + microSD:** A convenient setup for trying different operating systems using separate microSD cards.
+- **CM5 Lite + NVMe SSD:** A good option for a dedicated Linux installation with additional storage.
+- **microSD + NVMe SSD:** You can use both storage devices together, depending on your operating system and boot configuration.
+
+For maximum flexibility when experimenting with different operating systems, we recommend the **wireless CM5 Lite** variant.
 
 ---
 
