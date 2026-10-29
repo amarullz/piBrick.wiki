@@ -14,7 +14,7 @@ Whether you're building your first piBrick, customizing an existing device, or c
 
 ### 🧱 piBrick Projects
 
-- [piBrick Projects & Models](Models) — Explore available and upcoming piBrick models, their specifications, and hardware differences.
+- [piBrick Projects & Models](piBrick-Projects-&-Models) — Explore available and upcoming piBrick models, their specifications, and hardware differences.
 
 ### 🛒 Purchasing piBrick
 
