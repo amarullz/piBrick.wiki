@@ -2,7 +2,8 @@
 
 **piBrick is an Open Source Hardware project(s).**
 
-<img width="720" height="200" alt="image" src="https://github.com/user-attachments/assets/b2cf580d-d974-45d2-9ec0-026bbb6515e4" />
+<img src="https://github.com/user-attachments/assets/b2cf580d-d974-45d2-9ec0-026bbb6515e4" />
+
 
 The piBrick project explores and develops open-source hardware designs, tools, and solutions for handheld computing and beyond. Built around the idea of making hardware more accessible, customizable, and extensible, piBrick encourages makers, developers, and hardware enthusiasts to explore, build, modify, and improve its designs.
 
