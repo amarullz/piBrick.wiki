@@ -28,7 +28,7 @@ Package contents may vary by product version. Refer to your package documentatio
 - **1S LiPo battery** — a compatible single-cell battery with integrated PCM/BMS protection.
 - **M.2 NVMe SSD** — optional if you plan to use another supported storage or boot configuration.
 
-See [Additional Parts & Accessories](Additional-Parts-and-Accessories) for component specifications and compatibility information.
+See [🧩 Required Components to Source Yourself](Required-Components-to-Source-Yourself) for component specifications and compatibility information.
 
 ## ⚠️ 2. Safety Before Assembly
 
