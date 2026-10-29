@@ -1,4 +1,3 @@
-
 # 🖥️ piBrick USB Serial Console Guide
 
 The piBrick PocketCM5 has a built-in USB-to-serial interface that allows you to access the Linux terminal directly from a computer or mobile device.
@@ -15,13 +14,14 @@ This connection is useful for:
 
 - [1. Connect to the Serial Interface](#-1-connect-to-the-serial-interface)
 - [2. Configure the Linux Serial Console](#-2-configure-the-linux-serial-console)
-- [3. Connect from Linux](#-3-connect-from-linux)
-- [4. Connect from macOS](#-4-connect-from-macos)
-- [5. Connect from Windows](#-5-connect-from-windows)
-- [6. Connect from Android](#-6-connect-from-android)
-- [7. Install piBrick Drivers Without HDMI or SSH](#-7-install-pibrick-drivers-without-hdmi-or-ssh)
-- [8. Troubleshooting](#-8-troubleshooting)
-- [9. Useful Links](#-9-useful-links)
+- [3. Connect from a Web Browser](#-3-connect-from-a-web-browser)
+- [4. Connect from Linux](#-4-connect-from-linux)
+- [5. Connect from macOS](#-5-connect-from-macos)
+- [6. Connect from Windows](#-6-connect-from-windows)
+- [7. Connect from Android](#-7-connect-from-android)
+- [8. Install piBrick Drivers Without HDMI or SSH](#-8-install-pibrick-drivers-without-hdmi-or-ssh)
+- [9. Troubleshooting](#-9-troubleshooting)
+- [10. Useful Links](#-10-useful-links)
 
 ## 🔌 1. Connect to the Serial Interface
 
@@ -83,11 +83,44 @@ console=ttyAMA0,115200
 
 These settings configure the Linux serial console. They are not required merely for the USB-to-serial interface to be detected by the host computer.
 
-## 🐧 3. Connect from Linux
+## 🌐 3. Connect from a Web Browser
+
+You can access the piBrick serial console directly from a compatible web browser using **[piBrick Serial Shell](piBrick-Serial-Shell)**. No separate terminal application is required.
+
+**Open the web application:** https://preorder.amarullz.com/serial.html
+
+### Requirements
+
+- A modern Chromium-based browser, such as Google Chrome or Microsoft Edge.
+- An HTTPS connection to the Serial Shell website.
+- A USB data cable connected to piBrick's **bottom USB-C port**.
+- The **side switch in the UP position**.
+- Browser permission to access the selected serial device.
+
+### Connection Steps
+
+1. Connect piBrick's bottom USB-C port to your computer using a USB data cable.
+2. Set the side switch to the UP position.
+3. Open [piBrick Serial Shell](https://preorder.amarullz.com/serial.html).
+4. Choose **Serial** to use the browser's Web Serial API, or **USB** for a supported CH340 interface.
+5. Select the detected device and grant permission when the browser prompts you.
+6. Configure the baud rate to `115200` and use the serial settings required by the target device.
+7. Click or tap the terminal and press Enter if the Linux login prompt does not appear.
+
+To capture early boot messages, connect to the serial device before powering on piBrick.
+
+### Browser Notes
+
+- Web Serial and WebUSB availability depends on the browser, operating system, and device.
+- The WebUSB option supports compatible CH340 adapters with VID `0x1A86` and PID `0x7523`.
+- If the browser does not detect the device, check the cable, bottom USB-C port, side switch, and browser permissions.
+- See the **[piBrick Serial Shell Wiki](piBrick-Serial-Shell)** for virtual keyboard controls, macros, mobile usage, and additional troubleshooting.
+
+## 🐧 4. Connect from Linux
 
 Linux typically detects piBrick as a serial device such as `/dev/ttyACM0` or `/dev/ttyUSB0`.
 
-### 3.1. Find the Serial Device
+### 4.1. Find the Serial Device
 
 Run:
 
@@ -103,7 +136,7 @@ sudo dmesg --follow
 
 Look for a newly detected USB serial device.
 
-### 3.2. Install `screen`
+### 4.2. Install `screen`
 
 On Debian or Ubuntu-based systems, install `screen` if it is not already available:
 
@@ -112,7 +145,7 @@ sudo apt update
 sudo apt install screen
 ```
 
-### 3.3. Open the Serial Terminal
+### 4.3. Open the Serial Terminal
 
 Connect at 115200 baud:
 
@@ -130,11 +163,11 @@ To exit `screen`, press `Ctrl+A`, then `K`, and confirm with `Y`.
 
 If you cannot access the serial device without `sudo`, check your Linux distribution's serial-device permissions and user groups.
 
-## 🍎 4. Connect from macOS
+## 🍎 5. Connect from macOS
 
 macOS typically exposes USB serial devices under `/dev/cu.*`.
 
-### 4.1. Find the Serial Device
+### 5.1. Find the Serial Device
 
 Open Terminal and run:
 
@@ -144,7 +177,7 @@ ls /dev/cu.usbmodem* /dev/cu.usbserial* 2>/dev/null
 
 Identify the device corresponding to piBrick.
 
-### 4.2. Connect Using `screen`
+### 5.2. Connect Using `screen`
 
 If `screen` is available, run:
 
@@ -156,7 +189,7 @@ Replace `/dev/cu.usbmodemXXXX` with the actual device path. The device name may 
 
 To exit `screen`, press `Ctrl+A`, then `K`, and confirm with `Y`.
 
-## 🪟 5. Connect from Windows
+## 🪟 6. Connect from Windows
 
 On Windows, use a serial terminal application such as Tera Term or PuTTY.
 
@@ -180,7 +213,7 @@ To capture boot messages from the beginning, establish the serial connection bef
 
 If no COM port appears, check the cable, USB port, side switch position, and device detection.
 
-## 🤖 6. Connect from Android
+## 🤖 7. Connect from Android
 
 You can access the serial console from an Android device using a USB serial terminal application.
 
@@ -202,7 +235,7 @@ This application supports USB serial connections and can be used to monitor boot
 
 Your Android device must support USB host/OTG functionality, and the application must support the detected USB serial interface.
 
-## 🧰 7. Install piBrick Drivers Without HDMI or SSH
+## 🧰 8. Install piBrick Drivers Without HDMI or SSH
 
 The USB serial console is particularly useful when setting up a fresh piBrick installation. You can install the piBrick Linux drivers without connecting an HDMI display or accessing the device over SSH.
 
@@ -213,7 +246,7 @@ This method requires:
 - The piBrick driver source repository.
 - A serial terminal connected to piBrick.
 
-### 7.1. Copy the Driver Source to `bootfs`
+### 8.1. Copy the Driver Source to `bootfs`
 
 Download or clone the driver repository on your computer:
 
@@ -240,7 +273,7 @@ The repository contents may change between releases, so copy the complete source
 
 **Important:** Do not overwrite existing Raspberry Pi boot files. Ensure the boot partition has enough free space for the driver source.
 
-### 7.2. Boot piBrick and Open the Serial Console
+### 8.2. Boot piBrick and Open the Serial Console
 
 1. Safely eject the microSD card from your computer.
 2. Insert the card into piBrick.
@@ -251,7 +284,7 @@ The repository contents may change between releases, so copy the complete source
 
 Log in when the serial console displays the login prompt.
 
-### 7.3. Locate the Boot Partition
+### 8.3. Locate the Boot Partition
 
 Once logged in, determine where the boot partition is mounted.
 
@@ -266,7 +299,7 @@ ls /boot/pibrick-drivers
 
 Use the path that contains the copied `pibrick-drivers` directory.
 
-### 7.4. Run the Driver Installer
+### 8.4. Run the Driver Installer
 
 For a recent Raspberry Pi OS installation where the directory is under `/boot/firmware`, run:
 
@@ -284,7 +317,7 @@ sudo bash install.sh
 
 Follow the installer's output and wait for the process to finish. If the installer requests a reboot, reboot piBrick and reconnect to the serial console.
 
-### 7.5. Verify the Installation
+### 8.5. Verify the Installation
 
 After installation:
 
@@ -295,7 +328,7 @@ After installation:
 
 For additional setup instructions, see the [Quick Start Guide](Quick-Start-Guide#-5-install-the-pibrick-linux-drivers).
 
-## 🛠️ 8. Troubleshooting
+## 🛠️ 9. Troubleshooting
 
 ### USB Serial Device Not Detected
 
@@ -324,7 +357,7 @@ Verify that the baud rate is `115200` and that the terminal uses standard serial
 - Verify that the boot partition has enough free space.
 - Read any error messages printed by the installer before retrying.
 
-## 🔗 9. Useful Links
+## 🔗 10. Useful Links
 
 - [piBrick Linux Drivers](https://github.com/amarullz/pibrick-drivers)
 - [piBrick GitHub Repository](https://github.com/amarullz/piBrick)
