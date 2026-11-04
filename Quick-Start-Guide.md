@@ -51,7 +51,7 @@ Follow these steps to install the main components.
 1. **Open the enclosure.** Follow the [Case Opening Guide](https://www.youtube.com/watch?v=LbCXG7IgLO4) before disassembling your device.
 2. **Install the CM5.** With power disconnected (don't forget to remove kapton tape - see Photo-1), carefully fit the Raspberry Pi Compute Module 5 onto the piBrick MainBoard.
 3. **Prepare the heatsink.** Use the supplied hex tool to install the hex spacer from the heatsink.
-4. **Install the thermal pads and heatsink.** Position the thermal pads correctly and secure the heatsink using the screws supplied with it.
+4. **Install the thermal pads and heatsink.** Position the thermal pads correctly and secure the heatsink using the screws supplied with it (Use short screws provided on heatsink box).
 5. **Remove the battery holder.** Unscrew and set it aside.
 6. **Position the battery.** Place a compatible battery in the battery compartment and reinstall the holder.
 7. **Connect the battery.** Connect the battery cable to the connector at the bottom-left of the piBrick MainBoard, after verifying the connector orientation and polarity.
