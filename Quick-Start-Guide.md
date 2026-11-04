@@ -61,7 +61,7 @@ For detailed disassembly instructions, watch the [Case Opening Guide](https://ww
 
 | Remove Kapton Tape | CM5 Position |
 |---|---|
-|<img width="600" height="600" alt="kapton-remove" src="https://github.com/user-attachments/assets/7a93e647-8225-4a81-b5d6-e8a9e6a307d6" />|<img width="600" height="600" alt="cm5-position" src="https://github.com/user-attachments/assets/e997ebd1-d406-4c6f-ae2e-8c7bcbd0b6b3" />|
+|<img alt="kapton-remove" src="https://github.com/user-attachments/assets/7a93e647-8225-4a81-b5d6-e8a9e6a307d6" />|<img alt="cm5-position" src="https://github.com/user-attachments/assets/e997ebd1-d406-4c6f-ae2e-8c7bcbd0b6b3" />|
 
 
 
