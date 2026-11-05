@@ -75,6 +75,7 @@ Whether you're building your first piBrick, customizing an existing device, or c
 - [3D Models & Enclosures](3D-Models-and-Enclosures) — Enclosure designs and 3D-printing resources.
 
 # 🌐 Resources & Community
+- 🌐 piBrick Website: https://pibrick.net/
 - 🛟 piBrick Discord: https://discord.gg/e9qUdJ4aVr
 - 🔬 OSHWLab (PCB and Schematic): https://oshwlab.com/amarullz/pibrick-pocketcm5
 - 🤖 Github: https://github.com/amarullz/
