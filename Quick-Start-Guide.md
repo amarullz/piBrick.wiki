@@ -110,7 +110,7 @@ If you cannot use the built-in display or keyboard yet, you can access the devic
 - Raspberry Pi Connect
 
 #### 🖥️ Serial console driver installation
-If you don't have access to SSH, an HDMI display, or Raspberry Pi Connect, you can still access your piBrick terminal through its built-in USB-to-serial interface. See the [🖥️ USB Serial Console Guide](USB-Serial-Console-Guide) for setup instructions. You can also use Online tools **🔌piBrick Serial Shell** on https://serial.amarullz.com/ ([Repository](https://github.com/amarullz/piBrick-Serial-Shell))
+If you don't have access to SSH, an HDMI display, or Raspberry Pi Connect, you can still access your piBrick terminal through its built-in USB-to-serial interface. See the [🖥️ USB Serial Console Guide](USB-Serial-Console-Guide) for setup instructions. You can also use Online tools **🔌piBrick Serial Shell** on https://serial.pibrick.net/ ([Repository](https://github.com/amarullz/piBrick-Serial-Shell))
 
 ### Driver Source Code
 For driver source code and updates, visit the [piBrick Drivers repository](https://github.com/amarullz/pibrick-drivers).
@@ -156,7 +156,7 @@ Use [Vial](https://vial.rocks/) to customize key mappings.
 Keyboard firmware and the recovery keymap are available in the [piBrick PocketCM5 Keyboard Firmware repository](https://github.com/amarullz/pibrick_pocketcm5_keyboard).
 
 ## 🔗 8. Useful Links & Resources
-- 🔌 [piBrick Serial Shell](https://serial.amarullz.com/) - Browser based piBrick Serial Shell ([Repository](https://github.com/amarullz/piBrick-Serial-Shell))
+- 🔌 [piBrick Serial Shell](https://serial.pibrick.net/) - Browser based piBrick Serial Shell ([Repository](https://github.com/amarullz/piBrick-Serial-Shell))
 - 🐙 [piBrick GitHub Repository](https://github.com/amarullz/piBrick) — Main project repository.
 - ⚓ [piBrick Linux Drivers](https://github.com/amarullz/pibrick-drivers) — Display, touchscreen, power, and related drivers.
 - ⌨️ [Keyboard Firmware](https://github.com/amarullz/pibrick_pocketcm5_keyboard) — Keyboard firmware and recovery resources.
