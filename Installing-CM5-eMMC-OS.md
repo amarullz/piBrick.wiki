@@ -84,10 +84,11 @@ After `rpiboot` exposes the eMMC as a USB mass-storage device, you can write an 
 The easiest method is to use **Raspberry Pi Imager**:
 
 1. Download and open [Raspberry Pi Imager](https://www.raspberrypi.com/software/).
-2. Select the operating system you want to install, or choose a compatible custom image.
-3. Select the storage device corresponding to the CM5 eMMC.
-4. Carefully verify that you selected the correct device.
-5. Start writing the image and wait until the process finishes successfully.
+2. Use Ctrl+Alt+S to open the debug menu. Scroll down to **Advanced Options** and ensure **Enable Rpiboot/Fastboot Support** is enabled. `rpiboot` must be installed for this to work.
+3. Select the operating system you want to install, or choose a compatible custom image.
+4. Select the storage device corresponding to the CM5 eMMC.
+5. Carefully verify that you selected the correct device.
+6. Start writing the image and wait until the process finishes successfully.
 
 **⚠️ Important:** Make sure you select the CM5 eMMC, not your computer's internal drive, another external disk, or a microSD card. Writing the image erases the selected storage device.
 
