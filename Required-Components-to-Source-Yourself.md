@@ -49,6 +49,8 @@ The battery connects to the battery connector on the piBrick MainBoard.
 | | | |
 |---|---|---|
 |<img src="https://github.com/user-attachments/assets/a609d552-368a-402b-9345-8d564906df8d" />|<img src="https://github.com/user-attachments/assets/20e93472-1f96-4169-ad6f-2f53e4aad4d2" />|<img src="https://github.com/user-attachments/assets/62e3e8a5-22e7-469e-bd67-82c962e1b49f" />|
+<img alt="image" src="https://github.com/user-attachments/assets/8a757c50-bdfc-4eae-bd3d-a62f3aba7f2f" />
+
 
 Before connecting the battery:
 
