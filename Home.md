@@ -42,6 +42,14 @@ Whether you're building your first piBrick, customizing an existing device, or c
 - [📦 Package Contents](Package-Contents) — Check the included parts, accessories, tools, and screw sets, including their dimensions and intended uses.
   - [📦 Included Parts](Package-Contents#-included-parts) — Review the main unit, cooling system, wireless antenna, and assembly accessories.
   - [🔩 Screw Sets](Package-Contents#-screw-sets) — Identify screw sizes and their intended uses for enclosure, battery holder, NVMe SSD, and fan enclosure assembly.
+- [⚙️ Configurations](Configurations) — Explore useful Raspberry Pi configuration settings and Linux tips for piBrick PocketCM5.
+  - [📷 Enable the Camera](Configurations#-enable-the-camera) — Enable a compatible OV5647 camera connected to CAM0.
+  - [📡 Use the External Wi-Fi Antenna](Configurations#-use-the-external-wi-fi-antenna) — Select the external Wi-Fi antenna.
+  - [🚀 Enable PCIe Gen 3](Configurations#-enable-pcie-gen-3) — Configure the PCIe interface for Gen 3 operation.
+  - [🔌 USB Serial Debugging](Configurations#-usb-serial-debugging) — Enable and configure the serial console for boot debugging and system output.
+  - [🔤 Change the Linux Terminal Font Size](Configurations#-change-the-linux-terminal-font-size) — Adjust the font and size of the Linux text console.
+  - [🖥️ GNOME Desktop for Raspberry Pi OS](Configurations#-gnome-desktop-for-raspberry-pi-os) — Explore the GNOME desktop environment for Raspberry Pi OS.
+  - [🔗 Related Resources](Configurations#-related-resources) — Find Raspberry Pi documentation, piBrick drivers, source code, and community links.
 
 ## 🧩 Components to Source Yourself
 - [🧩 Required Components to Source Yourself](Required-Components-to-Source-Yourself) — Find the required components, battery specifications, CM5 selection guide, and storage installation instructions.
