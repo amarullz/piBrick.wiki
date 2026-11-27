@@ -8,7 +8,7 @@ Explore the open-source hardware projects developed under the piBrick initiative
 >
 > Designed for makers, developers, and hardware enthusiasts, PocketCM5 is an open-source hardware platform that you can build, customize, and explore.
 >
-> **[Explore piBrick PocketCM5 →](https://github.com/amarullz/piBrick/blob/main/Pocket-CM5/README.md)**
+> **[Explore piBrick PocketCM5 →](https://pibrick.net/model.html?id=pocketcm5)**
 
 ### 🚧 piBrick Slide
 
@@ -20,4 +20,4 @@ Explore the open-source hardware projects developed under the piBrick initiative
 >
 > *Specifications, hardware designs, and availability may change as development progresses.*
 >
-> **[Explore piBrick on GitHub →](https://github.com/amarullz/piBrick)**
+> **[Explore piBrick on GitHub →](https://pibrick.net/model.html?id=slide)**
