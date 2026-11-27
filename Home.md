@@ -71,9 +71,9 @@ Whether you're building your first piBrick, customizing an existing device, or c
 
 ## 🛠️ Guides & Troubleshooting
 
+- [FAQ](FAQ) — Frequently asked questions.
 - [Tweaks & Tips](Tweaks-and-Tips) — Customizations, useful configurations, and performance tips.
 - [Troubleshooting](Troubleshooting) — Diagnose and solve common hardware and software problems.
-- [FAQ](FAQ) — Frequently asked questions.
 - [Safety & Maintenance](Safety-and-Maintenance) — Safe handling, maintenance, and repair guidance.
 
 ## 📚 Technical Documentation
