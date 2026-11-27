@@ -440,13 +440,14 @@ lspci
 dmesg
 ```
 
-When sharing logs, remove passwords, access tokens, serial numbers, and other private information.
+- When sharing logs, remove passwords, access tokens, serial numbers, and other private information.
+- You can always ask support about your problem on **help** channel at [piBrick Discord Community](https://discord.pibrick.net/)
 
 ## 🔗 Related Resources
 
 - [piBrick Website](https://pibrick.net/)
 - [piBrick GitHub Repository](https://github.com/amarullz/piBrick)
 - [piBrick Linux Drivers](https://github.com/amarullz/pibrick-drivers)
-- [piBrick Serial Shell](https://preorder.amarullz.com/serial.html)
+- [piBrick Serial Shell](https://serial.pibrick.net/)
 - [Raspberry Pi Documentation](https://www.raspberrypi.com/documentation/)
-- [piBrick Discord Community](https://discord.gg/e9qUdJ4aVr)
+- [piBrick Discord Community](https://discord.pibrick.net/)
