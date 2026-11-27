@@ -20,4 +20,4 @@ Explore the open-source hardware projects developed under the piBrick initiative
 >
 > *Specifications, hardware designs, and availability may change as development progresses.*
 >
-> **[Explore piBrick on GitHub →](https://pibrick.net/model.html?id=slide)**
+> **[Explore piBrick Slide →](https://pibrick.net/model.html?id=slide)**
