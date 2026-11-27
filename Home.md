@@ -49,6 +49,7 @@ Whether you're building your first piBrick, customizing an existing device, or c
   - [🔌 USB Serial Debugging](Configurations#-usb-serial-debugging) — Enable and configure the serial console for boot debugging and system output.
   - [🔤 Change the Linux Terminal Font Size](Configurations#-change-the-linux-terminal-font-size) — Adjust the font and size of the Linux text console.
   - [🖥️ GNOME Desktop for Raspberry Pi OS](Configurations#-gnome-desktop-for-raspberry-pi-os) — Explore the GNOME desktop environment for Raspberry Pi OS.
+  - [🔌 Activate Internal USB VBUS](Configurations#-activate-internal-usb-vbus) — Enable or disable power to the internal USB connector using GPIO 21.
   - [🔗 Related Resources](Configurations#-related-resources) — Find Raspberry Pi documentation, piBrick drivers, source code, and community links.
 
 ## 🧩 Components to Source Yourself
