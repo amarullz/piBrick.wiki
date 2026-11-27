@@ -1,6 +1,7 @@
 Explore the open-source hardware projects developed under the piBrick initiative.
 
-### 📱 piBrick PocketCM5
+# 📱 piBrick PocketCM5
+<img width="368" height="680" alt="pibrick-pocketcm5" src="https://github.com/user-attachments/assets/fe61a96f-1eab-4344-8a5d-0dd8fee29f76" />
 
 > **A building block for handheld computing.**
 >
@@ -10,7 +11,8 @@ Explore the open-source hardware projects developed under the piBrick initiative
 >
 > **[Explore piBrick PocketCM5 →](https://pibrick.net/model.html?id=pocketcm5)**
 
-### 🚧 piBrick Slide
+# 🚧 piBrick Slide
+<img width="390" height="893" alt="pibrick-slide" src="https://github.com/user-attachments/assets/357b612a-320a-4ef8-bf79-1664a5c1b520" />
 
 > **Slide and Type.**
 >
