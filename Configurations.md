@@ -74,6 +74,53 @@ If you want to try the GNOME desktop environment on Raspberry Pi OS, see the com
 
 Review the project's installation instructions and compatibility notes before proceeding.
 
+## 🔌 Activate Internal USB VBUS
+
+The internal USB connector's VBUS power can be enabled by setting **GPIO 21 as an output HIGH**.
+
+There are two ways to activate it.
+
+### Method 1: Enable VBUS Automatically at Boot
+
+To enable internal USB VBUS automatically whenever piBrick starts, add the following line to `/boot/firmware/config.txt`:
+
+```ini
+gpio=21=op,dh
+```
+
+Save the file and reboot.
+
+**Note:** GPIO 21 will be configured as an output HIGH during boot, keeping internal USB VBUS enabled by default. This setting remains active across reboots unless changed by another GPIO configuration or runtime software.
+
+### Method 2: Control VBUS from the Terminal
+
+You can also enable or disable internal USB VBUS at runtime without rebooting.
+
+**Enable VBUS:**
+
+```bash
+sudo pinctrl set 21 op dh
+```
+
+**Disable VBUS:**
+
+```bash
+sudo pinctrl set 21 op dl
+```
+
+**Check GPIO 21 status:**
+
+```bash
+pinctrl get 21
+```
+
+The `op` option configures GPIO 21 as an output, while `dh` and `dl` set its output level HIGH and LOW, respectively.
+
+**Note:** Runtime changes are temporary and will not persist after reboot unless you also configure GPIO 21 in `config.txt`.
+
+For more information, see the [Raspberry Pi GPIO configuration documentation](https://www.raspberrypi.com/documentation/computers/config_txt.html#gpio).
+
+
 ## 🔗 Related Resources
 
 - [Raspberry Pi Documentation](https://www.raspberrypi.com/documentation/)
