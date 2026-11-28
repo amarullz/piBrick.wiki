@@ -1,4 +1,4 @@
-# 🧩 3D Models and Enclosure
+# 🧊 3D Models and Enclosure
 
 This page provides links to the piBrick 3D model files and SketchUp design files. You can use these files to inspect the enclosure design, prepare 3D prints, or explore and modify the mechanical design.
 
