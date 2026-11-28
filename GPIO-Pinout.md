@@ -24,12 +24,11 @@ The table lists the physical pin number, GPIO number, and signal functions shown
 | 11 | GPIO9 | UART3_RX, SPI4_MISO, SPI0_SIO[1], I2C0_SCL | 12 | GPIO8 | UART3_TX, I2C0_SDA |
 | 13 | GPIO11 | I2C1_SCL, SPI4_SCLK, SPI0_SIO[0], SPI0_SCLK | 14 | GPIO7 | I2C3_SCL, SPI3_SCLK |
 | 15 | GPIO5 | UART2_RX, I2C2_SCL, SPI3_SIO[1] | 16 | GPIO16 | SPI1_CSn[2] |
-| 17 | GPIO6 | I2C3_SDA, SPI3_SIO[0] | 18 | GPIO20 | **Display Reset — should be left floating** |
+| 17 | GPIO6 | I2C3_SDA, SPI3_SIO[0] | 18 | GND | Ground |
 | 19 | GND | Ground | 20 | GND | Ground |
 
 ## ⚠️ Important Notes
 
-- **Pin 18 / GPIO20 is used for Display Reset.** The reference specifies that this pin should be left floating. Do not drive it or connect it to another signal.
 - Check the physical pin number and connector orientation before connecting any external hardware.
 - GPIO pins are signal connections, not general-purpose power outputs. Do not apply 5V to GPIO signal pins.
 - Alternate functions are listed as shown in the supplied pinout reference. A pin's available function depends on the active device-tree configuration and software setup.
