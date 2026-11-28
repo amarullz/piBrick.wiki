@@ -84,7 +84,7 @@ Whether you're building your first piBrick, customizing an existing device, or c
 - [📐 Hardware Reference](Hardware-Reference) — Hardware specifications, PCB information, schematics, and connector pinouts.
 - [📍 Pinouts](Pinouts)
   - [🔌 GPIO Pinout](Pinouts#-pibrick-gpio-pinout) — 20-pin H1 connector pin assignments, GPIO numbers, and alternate functions.
-  = [♆ Internal USB Connector](Pinouts#-internal-usb-connector-usbext) - Internal USB 2.0 connection through the USBEXT JST4 connector.
+  - [♆ Internal USB Connector](Pinouts#-internal-usb-connector-usbext) - Internal USB 2.0 connection through the USBEXT JST4 connector.
 - [🌿 Software & Development](Software-and-Development) — Linux drivers, device tree overlays, firmware, and development instructions.
 
 
