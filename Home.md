@@ -72,16 +72,18 @@ Whether you're building your first piBrick, customizing an existing device, or c
 
 ## 🛠️ Guides & Troubleshooting
 
-- [FAQ](FAQ) — Frequently asked questions.
-- [Tweaks & Tips](Tweaks-and-Tips) — Customizations, useful configurations, and performance tips.
-- [Troubleshooting](Troubleshooting) — Diagnose and solve common hardware and software problems.
-- [Safety & Maintenance](Safety-and-Maintenance) — Safe handling, maintenance, and repair guidance.
+- [❔ FAQ](FAQ) — Frequently asked questions.
+- [🔬 Troubleshooting](Troubleshooting) — Diagnose and solve common hardware and software problems.
+- [🛡️ Safety & Maintenance](Safety-and-Maintenance) — Safe handling, maintenance, and repair guidance.
+- [🛠️ Tweaks & Tips](Tweaks-and-Tips) — Customizations, useful configurations, and performance tips.
+
 
 ## 📚 Technical Documentation
 
-- [Hardware Reference](Hardware-Reference) — Hardware specifications, PCB information, schematics, and connector pinouts.
-- [Software & Development](Software-and-Development) — Linux drivers, device tree overlays, firmware, and development instructions.
-- [3D Models & Enclosures](3D-Models-and-Enclosures) — Enclosure designs and 3D-printing resources.
+- [🧊 3D Models & Enclosures](3D-Models-and-Enclosures) — Enclosure designs and 3D-printing resources.
+- [📐 Hardware Reference](Hardware-Reference) — Hardware specifications, PCB information, schematics, and connector pinouts.
+- [🌿 Software & Development](Software-and-Development) — Linux drivers, device tree overlays, firmware, and development instructions.
+
 
 # 🌐 Resources & Community
 - 🌐 piBrick Website: https://pibrick.net/
