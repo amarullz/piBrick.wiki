@@ -41,3 +41,65 @@ The table lists the physical pin number, GPIO number, and signal functions shown
 - **Header type:** Female headers
 - **Pitch:** 2.0 mm
 - **Signals:** 3V, 5V, GND, and GPIO
+
+
+***
+
+
+# ♆ Internal USB Connector (USBEXT)
+
+The piBrick MainBoard provides an internal USB 2.0 connection through the **USBEXT JST4 connector**. It exposes USB data signals and a controllable VBUS power connection.
+
+## 📍 Connector Pinout
+
+<img width="640" height="888" alt="image" src="https://github.com/user-attachments/assets/a99beaf5-fc84-4925-ba2f-abda4ef1669f" />
+
+**Connector orientation:** Hold the connector with its flat side facing down. The pin order is read from left to right:
+
+| Pin | Signal | Description |
+|---:|---|---|
+| 1 | GND | Ground |
+| 2 | D+ | USB Data Positive |
+| 3 | D− | USB Data Negative |
+| 4 | VBUS | USB 5V Power |
+
+*JST4 connector, flat side facing down, viewed from the connector side.*
+
+## ⚡ VBUS Power Control
+
+**VBUS is disabled by default.** The connector will not supply USB power unless **GPIO21 is configured as an output HIGH**.
+
+Enable VBUS manually:
+
+```bash
+sudo pinctrl set 21 op dh
+```
+
+Disable VBUS:
+
+```bash
+sudo pinctrl set 21 op dl
+```
+
+Check the current GPIO21 configuration:
+
+```bash
+pinctrl get 21
+```
+
+### 🔄 Enable VBUS Automatically at Boot
+
+To keep internal USB VBUS enabled after every boot, add this line to `/boot/firmware/config.txt`:
+
+```ini
+gpio=21=op,dh
+```
+
+Save the file and reboot.
+
+## ⚠️ Important Notes
+
+- **Do not follow JST cable wire colors.** Wire colors may vary between cables and manufacturers.
+- Always follow the connector pin order and signal labels documented above.
+- GPIO21 controls the VBUS power enable. Setting it HIGH enables USB 5V power; setting it LOW disables it.
+- Make sure the connector orientation is correct before connecting any cable or peripheral.
