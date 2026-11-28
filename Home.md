@@ -82,6 +82,7 @@ Whether you're building your first piBrick, customizing an existing device, or c
 
 - [🧊 3D Models & Enclosures](3D-Models-and-Enclosures) — Enclosure designs and 3D-printing resources.
 - [📐 Hardware Reference](Hardware-Reference) — Hardware specifications, PCB information, schematics, and connector pinouts.
+- [🔌 GPIO Pinout](GPIO-Pinout) — 20-pin H1 connector pin assignments, GPIO numbers, and alternate functions.
 - [🌿 Software & Development](Software-and-Development) — Linux drivers, device tree overlays, firmware, and development instructions.
 
 
