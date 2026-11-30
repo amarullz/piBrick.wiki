@@ -29,17 +29,18 @@ Package contents may vary depending on the selected purchase option. Check your 
 - JST2-PH cable
 - JST4-SH cable
 
-## 🔩 Screw Sets
+### 🔩 Screw Sets
 
 The package includes four types of flat-head screws for mounting and securing the piBrick hardware. Identify each screw by its size, screw type, and intended use before assembly.
 
-Screw Size| Head Style| Screw Type| Intended Use
-M2.0 × 10 mm| Flat Head| Standard| Fastening the enclosure
-M1.7 × 5 mm| Flat Head| Self-Tapping| Securing the battery holder, Speaker-IO, and display/keyboard holder
-M2.0 × 3 mm| Flat Head| Non-Self-Tapping| Securing an M.2 NVMe SSD to the MainBoard
-M1.7 × 8 mm| Flat Head| Self-Tapping| Fastening the cooling fan enclosure
+| Screw Size | Head Style | Screw Type | Intended Use |
+|---|---|---|---|
+| **M2.0 × 10 mm** | Flat Head | Standard | Fastening the enclosure |
+| **M1.7 × 5 mm** | Flat Head | Self-Tapping | Securing the battery holder, Speaker-IO, and display/keyboard holder |
+| **M2.0 × 3 mm** | Flat Head | Non-Self-Tapping | Securing an M.2 NVMe SSD to the MainBoard |
+| **M1.7 × 8 mm** | Flat Head | Self-Tapping | Fastening the cooling fan enclosure |
 
-Important: All screws use a flat-head design. Use the correct screw type and length for each mounting point. Do not force a screw into a hole or overtighten it, as this may damage the enclosure, PCB, or mounted components. In particular, do not substitute self-tapping screws for non-self-tapping screws.
+**Important:** All screws use a flat-head design. Use the correct screw type and length for each mounting point. Do not force a screw into a hole or overtighten it, as this may damage the enclosure, PCB, or mounted components. In particular, do not substitute self-tapping screws for non-self-tapping screws.
 
 The heatsink may have its own screws and spacers supplied with the heatsink assembly. Use those parts for heatsink installation rather than substituting screws from the general screw sets.
 
