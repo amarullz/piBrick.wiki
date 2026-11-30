@@ -31,7 +31,7 @@ Package contents may vary depending on the selected purchase option. Check your 
 
 ### 🔩 Screw Sets
 
-The package includes four types of flat-head screws for mounting and securing the piBrick hardware. Identify each screw by its size, screw type, and intended use before assembly.
+The package includes four types of screws for mounting and securing the piBrick hardware. Identify each screw by its size, screw type, and intended use before assembly.
 
 | Screw Size | Head Style | Screw Type | Intended Use |
 |---|---|---|---|
