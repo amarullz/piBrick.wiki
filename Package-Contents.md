@@ -35,7 +35,7 @@ The package includes four types of flat-head screws for mounting and securing th
 
 | Screw Size | Head Style | Screw Type | Intended Use |
 |---|---|---|---|
-| **M2.0 × 10 mm** | Flat Head | Standard | Fastening the enclosure |
+| **M2.0 × 10 mm** | Flat Head | Non-Self-Tapping | Fastening the enclosure |
 | **M1.7 × 5 mm** | Flat Head | Self-Tapping | Securing the battery holder, Speaker-IO, and display/keyboard holder |
 | **M2.0 × 3 mm** | Flat Head | Non-Self-Tapping | Securing an M.2 NVMe SSD to the MainBoard |
 | **M1.7 × 8 mm** | Flat Head | Self-Tapping | Fastening the cooling fan enclosure |
