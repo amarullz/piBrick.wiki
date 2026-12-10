@@ -101,6 +101,7 @@ Whether you're building your first piBrick, customizing an existing device, or c
 
 ## 🛠️ Tools
 - 🔌 Online **piBrick Serial Shell**: https://serial.pibrick.net/ ([Repository](https://github.com/amarullz/piBrick-Serial-Shell))
+- 🚧 Online **piBrick Web RPIBoot**: https://rpiboot.pibrick.net/ ([Repository](https://github.com/amarullz/pibrick-web-rpiboot))
 
 ## 🗂️ Resources Repository
 - **Linux Driver**
